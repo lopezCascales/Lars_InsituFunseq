@@ -1,0 +1,36 @@
+bcl2fastq \                                                                          --runfolder-dir /media/lopez_cascales/DATA2/lars/L001/240817_M02701_0060_000000000-DLD5W/Data/Intensities/BaseCalls \
+  --output-dir /media/lopez_cascales/DATA2/lars/L001/240817_M02701_0060_000000000-DLD5W/Data/Intensities/BaseCalls \
+  --sample-sheet SampleSheet.csv \
+  --barcode-mismatches 1 \
+  -p 32
+
+
+cutadapt \
+  -g ^TTATAACCAT...ATGGTTATAA \
+  -o Toba_PDT_on_R1.fastq.gz \
+  -p Toba_PDT_on_R2.fastq.gz \
+  Undetermined_S0_L001_R1_001.fastq.gz \
+  Undetermined_S0_L001_R2_001.fastq.gz
+This is cutadapt 5.1 with Python 3.12.3
+Command line parameters: -g ^TTATAACCAT...ATGGTTATAA -o Toba_PDT_on_R1.fastq.gz -p Toba_PDT_on_R2.fastq.gz Undetermined_S0_L001_R1_001.fastq.gz Undetermined_S0_L001_R2_001.fastq.gz
+Processing paired-end reads on 1 core ...
+[8<----------] 00:00:01       180,000 reads @   5.8 µs/read;  10.36 M reads/minu[8=----------] 00:00:02       360,000 reads @   5.7 µs/read;  10.46 M reads/minu[ 8<---------] 00:00:03       540,000 reads @   5.8 µs/read;  10.34 M reads/minu[ 8=---------] 00:00:04       720,000 reads @   5.8 µs/read;  10.38 M reads/minu[  8<--------] 00:00:05       900,000 reads @   5.7 µs/read;  10.47 M reads/minuDone           00:00:05     1,023,327 reads @   5.8 µs/read;  10.41 M reads/minute
+
+=== Summary ===
+
+Total read pairs processed:          1,023,327
+  Read 1 with adapter:                       0 (0.0%)
+Pairs written (passing filters):     1,023,327 (100.0%)
+
+Total basepairs processed:   235,365,210 bp
+  Read 1:    30,699,810 bp
+  Read 2:   204,665,400 bp
+Total written (filtered):    235,365,210 bp (100.0%)
+  Read 1:    30,699,810 bp
+  Read 2:   204,665,400 bp
+
+=== First read: Adapter 1 ===
+
+Sequence: TTATAACCAT...ATGGTTATAA; Type: linked; Length: 10+10; 5' trimmed: 0 times; 3' trimmed: 0 times
+
+#################################################################################################
