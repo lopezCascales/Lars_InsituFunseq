@@ -1,0 +1,19 @@
+### /usr/lib/rna-star/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 32   --genomeDir STAR_hg38_mScarlet_EGFP   --genomeFastaFiles REF_hg38_mScarlet_EGFP/hg38_mScarlet_EGFP.fa      --sjdbGTFfile REF_hg38_mScarlet_EGFP/hg38_mScarlet_EGFP.gtf   --sjdbOverhang 249
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	REF_hg38_mScarlet_EGFP/hg38_mScarlet_EGFP.fa 
+genomeSAindexNbases	14
+genomeChrBinNbits	18
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	249
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	REF_hg38_mScarlet_EGFP/hg38_mScarlet_EGFP.gtf
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	713155765 5613838374
